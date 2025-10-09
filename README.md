@@ -10,7 +10,7 @@ Always open to new opportunities, inspiring conversations, and meaningful collab
 
 ## 🔗 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rebecca-ayodele-012065298?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rebecca-ayodele-012065298)
 [![Portfolio](https://img.shields.io/badge/Portfolio-006400?style=for-the-badge&logo=About.me&logoColor=white)](https://portfolio-seven-beta-91.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-2E8B57?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rebeccaayodele08@gmail.com)
 
