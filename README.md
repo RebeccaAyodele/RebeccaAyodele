@@ -11,7 +11,6 @@ Always open to new opportunities, inspiring conversations, and meaningful collab
 ## 🔗 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rebecca-ayodele-012065298)
-
 [![Email](https://img.shields.io/badge/Email-2E8B57?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rebeccaayodele08@gmail.com)
 
 
