@@ -1,6 +1,6 @@
 #  Hi, I'm Rebecca  
 
-I’m a **Front-End Developer and AI Enthusiast** who enjoys learning, creating, and solving real problems through tech.  
+I’m a **Software Engineer and AI/ML Enthusiast** who enjoys learning, creating, and solving real problems through tech.  
 Currently studying **Computer Science with Mathematics** at **Obafemi Awolowo University (OAU)**, I’m constantly exploring new ways to grow and bring ideas to life.  
 
 I’m curious by nature, detail-oriented, and drawn to projects that make a difference.  
